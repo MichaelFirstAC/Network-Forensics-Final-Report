@@ -5,7 +5,7 @@ PCAP analysis of a real-world-style intrusion: an RDP brute force against an int
 | | |
 |---|---|
 | **Course** | Network Forensics, BINUS International University |
-| **Author** | Michael Arianno C ([@MichaelFirstAC](https://github.com/MichaelFirstAC)) |
+| **Author** | Michael Arianno C & Harris Ekaputra Suryadi ([@MichaelFirstAC](https://github.com/MichaelFirstAC)) ([@HES2209](https://github.com/HES2209)) |
 | **Course blog** | [Network Forensics Course in Binus International](https://networkforensicscoursebinusmichael.blogspot.com/) |
 | **Evidence** | `case001.pcap` from [DFIR Madness, Case 001](https://dfirmadness.com/the-stolen-szechuan-sauce/) |
 | **Verdict** | High-risk security breach: domain controller and workstation compromised |
