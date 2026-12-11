@@ -20,16 +20,11 @@ All packet analysis was done in **Wireshark 4.6.9** only (no command-line packet
 
 ## Repository contents
 
-```
-.
-├── README.md                  ← you are here
-├── report/                    ← final report (PDF / DOCX), both cases
-├── presentation/              ← final presentation slides
-└── evidence/
-    └── screenshots/
-        ├── case001/           ← Wireshark exhibits F1-A … F4-B
-        └── case002/           ← Wireshark exhibits F1-A … F3-C
-```
+| File | Contents |
+|---|---|
+| [`README.md`](README.md) | This overview |
+| [`PCAP Analysis Final Project Report - Michael & Harris L6AC.pdf`](<PCAP Analysis Final Project Report - Michael & Harris L6AC.pdf>) | Full report for both cases, with methods, frame references and Wireshark screenshot exhibits |
+| [`Network Forensics Project Presentation - Michael & Harris.pptx`](<Network Forensics Project Presentation - Michael & Harris.pptx>) | Final presentation slides (18 slides, with speaker notes) |
 
 > The capture files themselves are **not** stored here. Case 001 is 197.6 MB, above GitHub's 100 MB file limit, and Case 002 contains live malware traffic. Download both from the sources below and verify their hashes before use.
 
